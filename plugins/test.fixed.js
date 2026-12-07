@@ -1,7 +1,7 @@
 export const meta = {
   id: 'test.fixed',
   name: '測試固定流',
-  version: '1.0.0',
+  version: '1.0.1',
   protocol: 1,
   kind: 'source',
   description: 'HPP 驗收用虛構源：不連任何站點，只回傳一段公共 HLS 測試流。',

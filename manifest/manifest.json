@@ -48,7 +48,7 @@
     {
       "id": "test.fixed",
       "name": "測試固定流",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "HPP 1.0 驗收用虛構源：不連任何站點，只回公共 HLS 測試流，用來驗證播放會話 / m3u8 改寫 / 分片代理。",
       "url": "../plugins/test.fixed.js"
     },
