@@ -1,6 +1,6 @@
 {
   "name": "hg-hub-sources",
-  "description": "HGhub Web HPP 1.0 可用播放源：63 個源，逐個實取首分片驗證",
+  "description": "HGhub Web HPP 1.0 可用播放源：64 個源，逐個實取首分片驗證",
   "author": "hermes for lengthjimmy2",
   "plugins": [
     {
@@ -135,6 +135,13 @@
       "version": "1.0.2",
       "description": "✓ 實測可播（首分片 >5KB）｜成人源",
       "url": "../plugins/haose.js"
+    },
+    {
+      "id": "hdmoli",
+      "name": "HDmoli",
+      "version": "1.1.0",
+      "description": "✓ 實測可播（真瀏覽器解析；首分片 400KB+）",
+      "url": "../plugins/hdmoli.js"
     },
     {
       "id": "heiliao.source",
