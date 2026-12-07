@@ -1,0 +1,63 @@
+{
+  "name": "hg-hub-sources",
+  "description": "HGhub Web 自製 HPP 1.0 單檔播放源：粵語港劇為主，含驗收用測試源",
+  "author": "hermes for lengthjimmy2",
+  "plugins": [
+    {
+      "id": "bdzy.source",
+      "name": "百度资源",
+      "version": "1.0.1",
+      "description": "苹果CMS 采集：港澳剧 t=17，type_pid 全空已自建父级；⚠️ m3u8 播放主机对本机 403。",
+      "url": "../plugins/bdzy.source.js"
+    },
+    {
+      "id": "ffzy.source",
+      "name": "非凡资源网（粤语）",
+      "version": "1.0.0",
+      "description": "非凡资源 cj.ffzyapi.com：香港剧 2340 部；多线路按 m3u8 集数排序，真线路排第一。",
+      "url": "../plugins/ffzy.source.js"
+    },
+    {
+      "id": "hkmovie.source",
+      "name": "港剧网（粤语）",
+      "version": "1.0.0",
+      "description": "hkmovie.net 服务端渲染爬虫：TVB 剧集 / 电影，分页 cursor，搜索 tvb-result。",
+      "url": "../plugins/hkmovie.source.js"
+    },
+    {
+      "id": "hongniu.source",
+      "name": "红牛资源（粤语）",
+      "version": "1.0.0",
+      "description": "红牛资源 hongniuzy2.com：港澳剧 523 部，type_pid 全空已自建父级分类。",
+      "url": "../plugins/hongniu.source.js"
+    },
+    {
+      "id": "huarenok.source",
+      "name": "华人OK影院",
+      "version": "1.0.0",
+      "description": "maccms10 服务端渲染爬虫：6 个分区、港台剧、粤语筛选（36/页）。⚠️ 上游 cdnhr2.b-cdn.net 已被 BunnyCDN 停用，播放待站方修复。",
+      "url": "../plugins/huarenok.source.js"
+    },
+    {
+      "id": "modu.source",
+      "name": "魔都资源网（粤语）",
+      "version": "1.0.1",
+      "description": "苹果CMS 采集：香港剧 694 部，wd=粤语 不可用 → 用香港/港剧分类 fallback。",
+      "url": "../plugins/modu.source.js"
+    },
+    {
+      "id": "test.fixed",
+      "name": "測試固定流",
+      "version": "1.0.0",
+      "description": "HPP 1.0 驗收用虛構源：不連任何站點，只回公共 HLS 測試流，用來驗證播放會話 / m3u8 改寫 / 分片代理。",
+      "url": "../plugins/test.fixed.js"
+    },
+    {
+      "id": "yhzy.source",
+      "name": "樱花资源（粤语）",
+      "version": "1.0.0",
+      "description": "苹果CMS 采集：香港剧 1655 部，搜索 / 分类 / 详情 / m3u8 直连；中文搜索可用。",
+      "url": "../plugins/yhzy.source.js"
+    }
+  ]
+}
