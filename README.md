@@ -5,7 +5,7 @@ HGhub Web 自製 **HPP 1.0 單檔播放源**（manifest 訂閱）。
 訂閱位址（manifest）：
 
 ```
-https://raw.githubusercontent.com/lengthjimmy2/hg-hub-sources/main/manifest/manifest.json
+https://raw.githubusercontent.com/lengthjimmy2-commits/hg-hub-sources/main/manifest/manifest.json
 ```
 
 在 HGhub Web → 插件中心 →「列表訂閱」貼上上面網址即可看到清單與更新狀態；
@@ -45,6 +45,16 @@ https://raw.githubusercontent.com/lengthjimmy2/hg-hub-sources/main/manifest/mani
 - `type_pid` 全 null 的站要自建 `PARENT_OF`，並同時改「頂層過濾」與「kid 分組」兩處
 - 同一採集商有多個 API 域名、播放主機各異：m3u8 403 時先試同家其他接口域名（`ffzy3.tv` → `cj.ffzyapi.com` 就係咁救回）
 - 粵語過濾一定要驗片名：部分站 search 會無視關鍵字回一堆無關片
+
+## 更新方式
+
+改完插件 → 同步改 `manifest/manifest.json` 的 `version`（網關以版本號判斷有沒有更新）→
+```bash
+cd ~/hghub-plugin-repo
+git add -A && git commit -m 'xxx.source 1.0.2' && git push origin HEAD:main
+```
+GitHub raw 有約 2–5 分鐘 CDN 快取，剛推完在 HGhub 按「檢查更新」可能仍見舊版本，等一會再按。
+網關側：插件中心 → 列表訂閱 → 檢查 → 安裝（實測 `test.fixed` 1.0.0→1.0.1 可以正常 update/install）。
 
 ## 授權
 
