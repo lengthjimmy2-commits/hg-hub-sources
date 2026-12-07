@@ -1,364 +1,448 @@
 {
   "name": "hg-hub-sources",
-  "description": "HGhub Web HPP 1.0 可用播放源快照：51 個源，全部實取首分片 >5KB 驗證",
+  "description": "HGhub Web HPP 1.0 可用播放源：63 個源，逐個實取首分片驗證",
   "author": "hermes for lengthjimmy2",
   "plugins": [
     {
       "id": "101movies",
       "name": "101Movies",
       "version": "1.1.3",
-      "description": "✓ 實測可播（分片 950716B）",
+      "description": "✓ 實測可播（首分片 >5KB）",
       "url": "../plugins/101movies.js"
+    },
+    {
+      "id": "4kav",
+      "name": "4k-av",
+      "version": "1.0.1",
+      "description": "✓ 實測可播（首分片 >5KB）",
+      "url": "../plugins/4kav.js"
     },
     {
       "id": "ai2048",
       "name": "麻豆传媒AI",
       "version": "0.1.1",
-      "description": "✓ 實測可播（分片 1797664B）｜成人源",
+      "description": "✓ 實測可播（首分片 >5KB）｜成人源",
       "url": "../plugins/ai2048.js"
     },
     {
       "id": "apple",
       "name": "小苹果",
       "version": "1.0.1",
-      "description": "✓ 實測可播（分片 1092468B）｜粵語",
+      "description": "✓ 實測可播（首分片 >5KB）｜粵語",
       "url": "../plugins/apple.js"
+    },
+    {
+      "id": "auete.source",
+      "name": "Auete影视",
+      "version": "1.0.0",
+      "description": "✓ 實測可播（首分片 >5KB）",
+      "url": "../plugins/auete.source.js"
     },
     {
       "id": "av591.source",
       "name": "591AV",
       "version": "1.0.1",
-      "description": "✓ 實測可播（分片 931920B）｜成人源",
+      "description": "✓ 實測可播（首分片 >5KB）｜成人源",
       "url": "../plugins/av591.source.js"
+    },
+    {
+      "id": "avjb",
+      "name": "AVJB",
+      "version": "1.0.1",
+      "description": "✓ 實測可播（首分片 >5KB）｜成人源",
+      "url": "../plugins/avjb.js"
     },
     {
       "id": "bl911",
       "name": "911爆料网",
       "version": "1.0.2",
-      "description": "✓ 實測可播（分片 1300032B）｜成人源",
+      "description": "✓ 實測可播（首分片 >5KB）｜成人源",
       "url": "../plugins/bl911.js"
     },
     {
       "id": "cg91.source",
       "name": "91吃瓜",
       "version": "1.0.4",
-      "description": "✓ 實測可播（分片 1617936B）｜成人源",
+      "description": "✓ 實測可播（首分片 >5KB）｜成人源",
       "url": "../plugins/cg91.source.js"
     },
     {
       "id": "chengguo.source",
       "name": "橙果短剧",
       "version": "1.0.3",
-      "description": "✓ 實測可播（分片 6712928B）｜成人源",
+      "description": "✓ 實測可播（首分片 >5KB）｜成人源",
       "url": "../plugins/chengguo.source.js"
     },
     {
       "id": "ck69.source",
       "name": "黄色仓库",
       "version": "1.0.0",
-      "description": "✓ 實測可播（分片 2162000B）｜成人源",
+      "description": "✓ 實測可播（首分片 >5KB）｜成人源",
       "url": "../plugins/ck69.source.js"
     },
     {
       "id": "dbku.source",
       "name": "独播库",
       "version": "1.0.1",
-      "description": "✓ 實測可播（分片 667024B）",
+      "description": "✓ 實測可播（首分片 >5KB）",
       "url": "../plugins/dbku.source.js"
     },
     {
       "id": "dhvideo.source",
       "name": "豆花电影网",
       "version": "1.0.0",
-      "description": "✓ 實測可播（分片 4111184B）",
+      "description": "✓ 實測可播（首分片 >5KB）",
       "url": "../plugins/dhvideo.source.js"
     },
     {
       "id": "djdq",
       "name": "短剧大全",
       "version": "1.0.4",
-      "description": "✓ 實測可播（分片 2358848B）",
+      "description": "✓ 實測可播（首分片 >5KB）",
       "url": "../plugins/djdq.js"
     },
     {
       "id": "duoduo",
       "name": "多多追剧",
       "version": "1.1.2",
-      "description": "✓ 實測可播（分片 1037008B）",
+      "description": "✓ 實測可播（首分片 >5KB）",
       "url": "../plugins/duoduo.js"
     },
     {
       "id": "ffzy.source",
       "name": "非凡资源网",
       "version": "1.0.0",
-      "description": "✓ 實測可播（分片 687140B）｜粵語",
+      "description": "✓ 實測可播（首分片 >5KB）｜粵語",
       "url": "../plugins/ffzy.source.js"
     },
     {
       "id": "girigiri.source",
       "name": "GiriGiri",
       "version": "1.0.0",
-      "description": "✓ 實測可播（分片 1776036B）",
+      "description": "✓ 實測可播（首分片 >5KB）",
       "url": "../plugins/girigiri.source.js"
     },
     {
       "id": "gscenes",
       "name": "基色短剧",
       "version": "0.1.1",
-      "description": "✓ 實測可播（分片 448576B）｜成人源",
+      "description": "✓ 實測可播（首分片 >5KB）｜成人源",
       "url": "../plugins/gscenes.js"
     },
     {
       "id": "haose",
       "name": "好色TV",
       "version": "1.0.2",
-      "description": "✓ 實測可播（分片 2305824B）｜成人源",
+      "description": "✓ 實測可播（首分片 >5KB）｜成人源",
       "url": "../plugins/haose.js"
     },
     {
       "id": "heiliao.source",
       "name": "黑料网",
       "version": "1.0.3",
-      "description": "✓ 實測可播（分片 1665696B）｜成人源",
+      "description": "✓ 實測可播（首分片 >5KB）｜成人源",
       "url": "../plugins/heiliao.source.js"
     },
     {
       "id": "hhkan.source",
       "name": "好好看",
       "version": "1.0.3",
-      "description": "✓ 實測可播（分片 372240B）",
+      "description": "✓ 實測可播（首分片 >5KB）",
       "url": "../plugins/hhkan.source.js"
+    },
+    {
+      "id": "hkdoll",
+      "name": "玩偶姐姐",
+      "version": "1.0.1",
+      "description": "✓ 實測可播（首分片 >5KB）｜成人源",
+      "url": "../plugins/hkdoll.js"
     },
     {
       "id": "hkmovie.source",
       "name": "港剧网（粤语）",
       "version": "1.0.0",
-      "description": "✓ 實測可播（分片 1980032B）｜粵語",
+      "description": "✓ 實測可播（首分片 >5KB）｜粵語",
       "url": "../plugins/hkmovie.source.js"
     },
     {
       "id": "hl365.source",
       "name": "黑料不打烊",
       "version": "1.0.2",
-      "description": "✓ 實測可播（分片 1417344B）｜成人源",
+      "description": "✓ 實測可播（首分片 >5KB）｜成人源",
       "url": "../plugins/hl365.source.js"
     },
     {
       "id": "hlws.source",
       "name": "51黑料",
       "version": "1.0.0",
-      "description": "✓ 實測可播（分片 1518112B）｜成人源",
+      "description": "✓ 實測可播（首分片 >5KB）｜成人源",
       "url": "../plugins/hlws.source.js"
     },
     {
       "id": "hongniu.source",
       "name": "红牛资源",
       "version": "1.0.0",
-      "description": "✓ 實測可播（分片 880224B）｜粵語",
+      "description": "✓ 實測可播（首分片 >5KB）｜粵語",
       "url": "../plugins/hongniu.source.js"
     },
     {
       "id": "huangdou.source",
       "name": "黄桃短剧",
       "version": "1.0.1",
-      "description": "✓ 實測可播（分片 4261408B）｜成人源",
+      "description": "✓ 實測可播（首分片 >5KB）｜成人源",
       "url": "../plugins/huangdou.source.js"
     },
     {
       "id": "huangguo",
       "name": "黄果短剧",
       "version": "1.0.0",
-      "description": "✓ 實測可播（分片 1680544B）｜成人源",
+      "description": "✓ 實測可播（首分片 >5KB）｜成人源",
       "url": "../plugins/huangguo.js"
     },
     {
       "id": "huangguo.source",
       "name": "黄果短剧",
       "version": "1.0.5",
-      "description": "✓ 實測可播（分片 5122256B）｜成人源",
+      "description": "✓ 實測可播（首分片 >5KB）｜成人源",
       "url": "../plugins/huangguo.source.js"
     },
     {
       "id": "huangguoac",
       "name": "黄果漫剧",
       "version": "0.1.3",
-      "description": "✓ 實測可播（分片 4391872B）｜成人源",
+      "description": "✓ 實測可播（首分片 >5KB）｜成人源",
       "url": "../plugins/huangguoac.js"
     },
     {
       "id": "huangpp",
       "name": "黄泡泡",
       "version": "0.2.1",
-      "description": "✓ 實測可播（分片 3031504B）｜成人源",
+      "description": "✓ 實測可播（首分片 >5KB）｜成人源",
       "url": "../plugins/huangpp.js"
     },
     {
       "id": "ikunzy.source",
       "name": "ikun资源站",
       "version": "1.0.1",
-      "description": "✓ 實測可播（分片 316028B）｜粵語",
+      "description": "✓ 實測可播（首分片 >5KB）｜粵語",
       "url": "../plugins/ikunzy.source.js"
     },
     {
       "id": "iqiyizy.source",
       "name": "爱奇艺资源站",
       "version": "1.0.2",
-      "description": "✓ 實測可播（分片 1108711B）｜粵語",
+      "description": "✓ 實測可播（首分片 >5KB）｜粵語",
       "url": "../plugins/iqiyizy.source.js"
     },
     {
       "id": "j18",
       "name": "18J.TV",
       "version": "1.0.1",
-      "description": "✓ 實測可播（分片 629440B）｜成人源",
+      "description": "✓ 實測可播（首分片 >5KB）｜成人源",
       "url": "../plugins/j18.js"
     },
     {
       "id": "jable.tv",
       "name": "Jable",
       "version": "1.0.6",
-      "description": "✓ 實測可播（分片 1593120B）｜成人源",
+      "description": "✓ 實測可播（首分片 >5KB）｜成人源",
       "url": "../plugins/jable.tv.js"
     },
     {
       "id": "jisu.source",
       "name": "极速追剧",
       "version": "1.0.1",
-      "description": "✓ 實測可播（分片 652360B）",
+      "description": "✓ 實測可播（首分片 >5KB）",
       "url": "../plugins/jisu.source.js"
     },
     {
       "id": "jpyy",
       "name": "金牌影视",
       "version": "1.0.1",
-      "description": "✓ 實測可播（分片 1008432B）｜粵語",
+      "description": "✓ 實測可播（首分片 >5KB）｜粵語",
       "url": "../plugins/jpyy.js"
     },
     {
       "id": "local.cxkjg",
       "name": "创享影视",
       "version": "0.1.1",
-      "description": "✓ 實測可播（分片 526776B）",
+      "description": "✓ 實測可播（首分片 >5KB）",
       "url": "../plugins/local.cxkjg.js"
+    },
+    {
+      "id": "local.ppnix",
+      "name": "PPnix",
+      "version": "0.1.1",
+      "description": "✓ 實測可播（首分片 >5KB）",
+      "url": "../plugins/local.ppnix.js"
+    },
+    {
+      "id": "madou",
+      "name": "麻豆社",
+      "version": "1.0.1",
+      "description": "✓ 實測可播（首分片 >5KB）｜成人源",
+      "url": "../plugins/madou.js"
     },
     {
       "id": "manko.source",
       "name": "Manko",
       "version": "1.1.0",
-      "description": "✓ 實測可播（分片 135924B）｜成人源",
+      "description": "✓ 實測可播（首分片 >5KB）｜成人源",
       "url": "../plugins/manko.source.js"
+    },
+    {
+      "id": "meiguo",
+      "name": "美果",
+      "version": "0.1.3",
+      "description": "✓ 實測可播（首分片 >5KB）｜成人源",
+      "url": "../plugins/meiguo.js"
     },
     {
       "id": "modu.source",
       "name": "魔都资源网",
       "version": "1.0.1",
-      "description": "✓ 實測可播（分片 451576B）｜粵語",
+      "description": "✓ 實測可播（首分片 >5KB）｜粵語",
       "url": "../plugins/modu.source.js"
     },
     {
       "id": "mrds",
       "name": "每日大赛",
       "version": "1.0.3",
-      "description": "✓ 實測可播（分片 1574512B）｜成人源",
+      "description": "✓ 實測可播（首分片 >5KB）｜成人源",
       "url": "../plugins/mrds.js"
     },
     {
       "id": "netflixgc.source",
       "name": "奈飞工厂",
       "version": "1.0.1",
-      "description": "✓ 實測可播（分片 89488B）",
+      "description": "✓ 實測可播（首分片 >5KB）",
       "url": "../plugins/netflixgc.source.js"
     },
     {
       "id": "ningguo",
       "name": "柠果",
       "version": "0.1.5",
-      "description": "✓ 實測可播（分片 431280B）｜成人源",
+      "description": "✓ 實測可播（首分片 >5KB）｜成人源",
       "url": "../plugins/ningguo.js"
     },
     {
       "id": "pianku.source",
       "name": "片库",
       "version": "1.1.0",
-      "description": "✓ 實測可播（分片 974780B）｜粵語",
+      "description": "✓ 實測可播（首分片 >5KB）｜粵語",
       "url": "../plugins/pianku.source.js"
     },
     {
       "id": "porna91",
       "name": "91Porna",
       "version": "1.0.3",
-      "description": "✓ 實測可播（分片 1370912B）｜成人源",
+      "description": "✓ 實測可播（首分片 >5KB）｜成人源",
       "url": "../plugins/porna91.js"
+    },
+    {
+      "id": "pornhub",
+      "name": "Pornhub",
+      "version": "1.0.1",
+      "description": "✓ 實測可播（首分片 >5KB）｜成人源",
+      "url": "../plugins/pornhub.js"
+    },
+    {
+      "id": "pornlulu",
+      "name": "撸撸视频 Pornlulu",
+      "version": "1.0.2",
+      "description": "✓ 實測可播（首分片 >5KB）｜成人源",
+      "url": "../plugins/pornlulu.js"
     },
     {
       "id": "porny",
       "name": "91Porny（九色）",
       "version": "1.0.1",
-      "description": "✓ 實測可播（分片 146828B）｜成人源",
+      "description": "✓ 實測可播（首分片 >5KB）｜成人源",
       "url": "../plugins/porny.js"
     },
     {
       "id": "ppp.source",
       "name": "PPP.Porn",
       "version": "1.0.0",
-      "description": "✓ 實測可播（分片 931920B）｜成人源",
+      "description": "✓ 實測可播（首分片 >5KB）｜成人源",
       "url": "../plugins/ppp.source.js"
     },
     {
       "id": "tangxin",
       "name": "糖心Vlog",
       "version": "1.0.1",
-      "description": "✓ 實測可播（分片 1503632B）｜成人源",
+      "description": "✓ 實測可播（首分片 >5KB）｜成人源",
       "url": "../plugins/tangxin.js"
     },
     {
       "id": "tangxin.vlog",
       "name": "糖心Vlog",
       "version": "1.0.3",
-      "description": "✓ 實測可播（分片 1503632B）｜成人源",
+      "description": "✓ 實測可播（首分片 >5KB）｜成人源",
       "url": "../plugins/tangxin.vlog.js"
     },
     {
       "id": "taoguo",
       "name": "桃果",
       "version": "0.1.2",
-      "description": "✓ 實測可播（分片 1203776B）｜成人源",
+      "description": "✓ 實測可播（首分片 >5KB）｜成人源",
       "url": "../plugins/taoguo.js"
     },
     {
       "id": "test.fixed",
       "name": "測試固定流",
       "version": "1.0.1",
-      "description": "✓ 實測可播（分片 1915156B）",
+      "description": "✓ 實測可播（首分片 >5KB）",
       "url": "../plugins/test.fixed.js"
     },
     {
       "id": "vsmov.source",
       "name": "VSMov",
       "version": "1.0.0",
-      "description": "✓ 實測可播（分片 1947241B）",
+      "description": "✓ 實測可播（首分片 >5KB）",
       "url": "../plugins/vsmov.source.js"
     },
     {
       "id": "xx9",
       "name": "主播视频",
       "version": "1.0.6",
-      "description": "✓ 實測可播（分片 1950320B）｜成人源",
+      "description": "✓ 實測可播（首分片 >5KB）｜成人源",
       "url": "../plugins/xx9.js"
     },
     {
       "id": "yhzy.source",
       "name": "樱花资源",
       "version": "1.0.0",
-      "description": "✓ 實測可播（分片 242896B）｜粵語",
+      "description": "✓ 實測可播（首分片 >5KB）｜粵語",
       "url": "../plugins/yhzy.source.js"
+    },
+    {
+      "id": "yingxi.source",
+      "name": "影夕视频",
+      "version": "1.0.1",
+      "description": "✓ 實測可播（首分片 >5KB）｜粵語",
+      "url": "../plugins/yingxi.source.js"
     },
     {
       "id": "youguo",
       "name": "柚果",
       "version": "0.1.2",
-      "description": "✓ 實測可播（分片 601984B）｜成人源",
+      "description": "✓ 實測可播（首分片 >5KB）｜成人源",
       "url": "../plugins/youguo.js"
+    },
+    {
+      "id": "zy155.source",
+      "name": "155资源站",
+      "version": "1.0.0",
+      "description": "✓ 實測可播（首分片 >5KB）｜成人源",
+      "url": "../plugins/zy155.source.js"
+    },
+    {
+      "id": "zy360.source",
+      "name": "360资源站",
+      "version": "1.0.1",
+      "description": "✓ 實測可播（首分片 >5KB）",
+      "url": "../plugins/zy360.source.js"
     }
   ]
 }
